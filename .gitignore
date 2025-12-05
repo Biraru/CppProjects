@@ -1,0 +1,7 @@
+# Code Editors
+.idea
+*/.idea
+
+# Builds
+
+*/cmake-build-debug
